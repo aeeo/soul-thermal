@@ -1,0 +1,14 @@
+[
+  {"name": "PMU tdie1", "value": 41.6},
+  {"name": "PMU tdie2", "value": 36.4},
+  {"name": "PMU tdie3", "value": 43.0},
+  {"name": "PMU tdie4", "value": 42.0},
+  {"name": "PMU2 tdie1", "value": 38.2},
+  {"name": "PMU2 tdie2", "value": -22.2},
+  {"name": "PMU2 tdie3", "value": 39.8},
+  {"name": "PMU tdev1", "value": 39.0},
+  {"name": "PMU2 tdev3", "value": -22.0},
+  {"name": "PMU2 tcal", "value": 51.8},
+  {"name": "gas gauge battery", "value": 28.0},
+  {"name": "NAND CH0 temp", "value": 37.0}
+]
